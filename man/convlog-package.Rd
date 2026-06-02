@@ -11,6 +11,11 @@ Offers wrappers for the 'convlog' crate from 'mjai-reviewer' \url{https://github
 \author{
 \strong{Maintainer}: Akiru Kato \email{paithiov909@gmail.com}
 
+Authors:
+\itemize{
+  \item Akiru Kato \email{paithiov909@gmail.com}
+}
+
 Other contributors:
 \itemize{
   \item Equim-chan (Author of the 'convlog' crate) [copyright holder]

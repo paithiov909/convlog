@@ -2,7 +2,7 @@
 name = "convlog"
 version = "0.2.0"
 authors = ["paithiov909", "Equim"]
-edition = "2021"
+edition = "2024"
 
 [lib]
 crate-type = ["staticlib", "lib"]
