@@ -1,6 +1,6 @@
 Package: convlog
 Title: Read Mahjong Logs From 'tenhou.net/6' Format
-Version: 0.0.10
+Version: 0.0.11
 Authors@R: c(
     person("Akiru", "Kato", , "paithiov909@gmail.com", role = c("aut", "cre")),
     person("Equim-chan", role = "cph",
@@ -19,7 +19,7 @@ Imports:
 Suggests:
     dplyr,
     testthat (>= 3.0.0)
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.0
 Config/testthat/edition: 3
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
